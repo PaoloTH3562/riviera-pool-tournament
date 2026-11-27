@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Riviera Pool Tournament 2026</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 24px 12px;
+  background: #f4f7fb;
+  font-family: Arial, sans-serif;
+  color: #183153;
+}
+
+h1 {
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #64748b;
+  margin-bottom: 35px;
+}
+
+.bracket {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 45px;
+  max-width: 950px;
+  margin: auto;
+}
+
+.column {
+  width: 280px;
+}
+
+.column h2 {
+  text-align: center;
+  font-size: 15px;
+  letter-spacing: 2px;
+  color: #64748b;
+  margin-bottom: 22px;
+}
+
+.match {
+  background: white;
+  border: 1px solid #dbe3ed;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 24px;
+  box-shadow: 0 4px 12px rgba(0,0,0,.06);
+}
+
+.player {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  border-bottom: 1px solid #edf1f5;
+}
+
+.player:last-child {
+  border-bottom: none;
+}
+
+.winner {
+  background: #e7f5ec;
+  color: #16723a;
+  font-weight: bold;
+}
+
+.score {
+  font-weight: bold;
+  font-size: 17px;
+}
+
+.final {
+  border: 2px solid #d5aa42;
+}
+
+.final-title {
+  color: #a67c22 !important;
+}
+
+.champion {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #a67c22;
+}
+
+.note {
+  text-align: center;
+  margin-top: 12px;
+  color: #64748b;
+  font-size: 13px;
+}
+
+@media (max-width: 650px) {
+  .bracket {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .column {
+    width: 100%;
+    max-width: 350px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<h1>🏆 Riviera Pool Tournament 2026</h1>
+<div class="subtitle">Knockout Stage</div>
+
+<div class="bracket">
+
+  <div class="column">
+
+    <h2>SEMIFINALS</h2>
+
+    <div class="match">
+      <div class="player winner">
+        <span>Paolo</span>
+        <span class="score">3</span>
+      </div>
+      <div class="player">
+        <span>Curtis Hartmann</span>
+        <span class="score">0</span>
+      </div>
+    </div>
+
+    <div class="match">
+      <div class="player winner">
+        <span>Ainur</span>
+        <span class="score">3</span>
+      </div>
+      <div class="player">
+        <span>Artman</span>
+        <span class="score">2</span>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="column">
+
+    <h2 class="final-title">FINAL</h2>
+
+    <div class="match final">
+      <div class="player">
+        <span>Paolo</span>
+        <span class="score">–</span>
+      </div>
+      <div class="player">
+        <span>Ainur</span>
+        <span class="score">–</span>
+      </div>
+    </div>
+
+    <div class="note">Race to 4 · Best of 7</div>
+
+  </div>
+
+</div>
+
+<div class="champion">
+  🏆 CHAMPION: To be decided
+</div>
+
+</body>
+</html>
